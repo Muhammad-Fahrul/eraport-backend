@@ -2,7 +2,7 @@ runtime: nodejs20
 
 env_variables:
   ALLOWED_ORIGIN: "https://muhammad-fahrul.github.io"
-  MONGO_URI: "mongodb+srv://fahrul:cilung@cluster0.adpu9uy.mongodb.net/raport"
+  MONGO_URI: ""
 
 handlers:
   - url: /assets
